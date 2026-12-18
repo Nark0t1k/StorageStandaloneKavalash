@@ -1,0 +1,8 @@
+name=Kavalash Stockage [B42]
+id=KAVALASH_Storage
+description=Entrepot virtuel par SafeHouse, transferts serveur et stockage SQLite.
+tags=Build 42;Multiplayer;Storage;Safehouse
+require=ZombieBuddy,KAVALASH_Base,KAVALASH_Economy,KAVALASH_SafehouseClaim
+ZBVersionMin=2.3.4
+version=1.0.0
+versionMin=42.21

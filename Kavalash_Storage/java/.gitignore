@@ -1,0 +1,3 @@
+# Generated locally by build-probe.ps1 and build-v2.ps1.
+# Never version test databases, Java class files or probe JARs.
+build/

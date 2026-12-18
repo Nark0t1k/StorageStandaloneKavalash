@@ -1,0 +1,9 @@
+{
+  "Sandbox_KavalashStorage": "Stockage Virtuel",
+  "Sandbox_KS_AllowAccess": "Autoriser l’accès au stockage virtuel",
+  "Sandbox_KS_AllowAccess_tooltip": "Interrupteur general du stockage virtuel : bloque la consultation, les depots et les retraits pour tous les joueurs, y compris les administrateurs. Ne supprime aucune donnee.",
+  "Sandbox_KS_AllowDeposit": "Autoriser les depots",
+  "Sandbox_KS_AllowDeposit_tooltip": "Autorise les joueurs a deposer dans le stockage virtuel. Les permissions individuelles des claims restent appliquees.",
+  "Sandbox_KS_AllowWithdraw": "Autoriser les retraits",
+  "Sandbox_KS_AllowWithdraw_tooltip": "Autorise les joueurs a retirer du stockage virtuel. Les permissions individuelles des claims restent appliquees."
+}

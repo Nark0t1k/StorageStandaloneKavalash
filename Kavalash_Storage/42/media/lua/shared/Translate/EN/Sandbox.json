@@ -1,0 +1,9 @@
+{
+  "Sandbox_KavalashStorage": "Virtual Storage",
+  "Sandbox_KS_AllowAccess": "Allow access to virtual storage",
+  "Sandbox_KS_AllowAccess_tooltip": "Global virtual storage switch: blocks browsing, deposits and withdrawals for all players, including administrators. Stored data is preserved.",
+  "Sandbox_KS_AllowDeposit": "Allow deposits",
+  "Sandbox_KS_AllowDeposit_tooltip": "Allow players to deposit into virtual storage. Individual safehouse permissions still apply.",
+  "Sandbox_KS_AllowWithdraw": "Allow withdrawals",
+  "Sandbox_KS_AllowWithdraw_tooltip": "Allow players to withdraw from virtual storage. Individual safehouse permissions still apply."
+}

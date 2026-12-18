@@ -1,0 +1,25 @@
+VERSION = 1,
+
+option KavalashStorage.AllowAccess
+{
+    type = boolean,
+    default = true,
+    page = KavalashStorage,
+    translation = KS_AllowAccess,
+}
+
+option KavalashStorage.AllowDeposit
+{
+    type = boolean,
+    default = true,
+    page = KavalashStorage,
+    translation = KS_AllowDeposit,
+}
+
+option KavalashStorage.AllowWithdraw
+{
+    type = boolean,
+    default = true,
+    page = KavalashStorage,
+    translation = KS_AllowWithdraw,
+}
